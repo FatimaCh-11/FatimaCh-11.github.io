@@ -18,16 +18,16 @@
 }
 
 [data-theme="light"] {
-    --bg-color: #F8FAFC;
+    --bg-color: #F1F5F9;
     --card-bg: #FFFFFF;
-    --primary-color: #2563EB;
+    --primary-color: #1D4ED8;
     --accent-color: #0891B2;
     --text-primary: #0F172A;
-    --text-secondary: #475569;
-    --border-color: #E2E8F0;
+    --text-secondary: #334155;
+    --border-color: #CBD5E1;
     
-    --nav-bg: rgba(248, 250, 252, 0.7);
-    --glass-bg: rgba(255, 255, 255, 0.7);
+    --nav-bg: rgba(255, 255, 255, 0.9);
+    --glass-bg: rgba(255, 255, 255, 0.85);
 }
 
 * {
@@ -1182,5 +1182,306 @@ footer h3 {
     
     .stats-container {
         grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* =========================================
+   Light Mode Polish & Elevation System
+   (Keeps dark mode completely unchanged)
+   ========================================= */
+[data-theme="light"] body {
+    background:
+        radial-gradient(circle at 88% 4%, rgba(29, 78, 216, 0.08), transparent 28rem),
+        radial-gradient(circle at 8% 36%, rgba(8, 145, 178, 0.08), transparent 30rem),
+        radial-gradient(circle at 85% 75%, rgba(29, 78, 216, 0.06), transparent 26rem),
+        var(--bg-color);
+}
+
+/* Navigation */
+[data-theme="light"] nav.scrolled {
+    background: rgba(255, 255, 255, 0.92);
+    border-bottom: 1px solid #CBD5E1;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+}
+
+[data-theme="light"] .nav-links li a {
+    color: #1E293B;
+}
+
+[data-theme="light"] .nav-links li a:hover {
+    color: var(--primary-color);
+}
+
+[data-theme="light"] .theme-toggle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #CBD5E1;
+    background: #FFFFFF;
+    color: #0F172A;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+}
+
+[data-theme="light"] .theme-toggle:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+    background: #EFF6FF;
+}
+
+[data-theme="light"] .glass {
+    border: 1px solid #CBD5E1;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+/* Hero */
+[data-theme="light"] .name {
+    background: linear-gradient(90deg, #0F172A 0%, #1D4ED8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+[data-theme="light"] .badge {
+    background: #EFF6FF;
+    border: 1px solid #93C5FD;
+    color: #1D4ED8;
+    box-shadow: 0 2px 10px rgba(29, 78, 216, 0.08);
+}
+
+[data-theme="light"] .image-wrapper {
+    box-shadow: 0 20px 45px rgba(29, 78, 216, 0.16), 0 4px 14px rgba(15, 23, 42, 0.08);
+}
+
+[data-theme="light"] .profile-img {
+    border-color: #FFFFFF;
+}
+
+[data-theme="light"] .circle-gradient {
+    background: radial-gradient(circle, rgba(29, 78, 216, 0.16) 0%, rgba(241, 245, 249, 0) 70%);
+}
+
+/* Buttons */
+[data-theme="light"] .btn-primary {
+    box-shadow: 0 6px 18px rgba(29, 78, 216, 0.28);
+}
+
+[data-theme="light"] .btn-primary:hover {
+    box-shadow: 0 10px 24px rgba(29, 78, 216, 0.36);
+}
+
+[data-theme="light"] .btn-secondary {
+    background: #FFFFFF;
+    color: #0F172A;
+    border: 1px solid #94A3B8;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+}
+
+[data-theme="light"] .btn-secondary:hover {
+    background: #F8FAFC;
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.09);
+}
+
+[data-theme="light"] .btn-outline {
+    background: #FFFFFF;
+    color: #1D4ED8;
+    border: 1.5px solid #1D4ED8;
+    box-shadow: 0 2px 8px rgba(29, 78, 216, 0.06);
+}
+
+[data-theme="light"] .btn-outline:hover {
+    background: #1D4ED8;
+    color: #FFFFFF;
+    box-shadow: 0 6px 16px rgba(29, 78, 216, 0.24);
+}
+
+/* Section Cards: Crisp Outlines & Layered Elevation */
+[data-theme="light"] .stat-card,
+[data-theme="light"] .info-card,
+[data-theme="light"] .skill-card,
+[data-theme="light"] .timeline-content,
+[data-theme="light"] .project-card,
+[data-theme="light"] .github-profile-card,
+[data-theme="light"] .certificate-card,
+[data-theme="light"] .contact-card {
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+[data-theme="light"] .stat-card:hover,
+[data-theme="light"] .skill-card:hover,
+[data-theme="light"] .timeline-content:hover,
+[data-theme="light"] .project-card:hover,
+[data-theme="light"] .github-profile-card:hover,
+[data-theme="light"] .contact-card:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 14px 32px rgba(29, 78, 216, 0.12), 0 4px 10px rgba(15, 23, 42, 0.05);
+}
+
+/* About Quick Info */
+[data-theme="light"] .info-card h4 {
+    border-bottom: 1px solid #CBD5E1;
+}
+
+[data-theme="light"] .info-list li i {
+    background: #EFF6FF;
+    border: 1px solid #BFDBFE;
+    color: #1D4ED8;
+}
+
+/* Skills */
+[data-theme="light"] .skill-bar {
+    background: #E2E8F0;
+    border: 1px solid #CBD5E1;
+}
+
+[data-theme="light"] .skill-tag {
+    background: #FFFFFF;
+    color: #1E293B;
+    border: 1px solid #CBD5E1;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+}
+
+[data-theme="light"] .skill-tag:hover {
+    background: var(--primary-color);
+    color: #FFFFFF;
+    border-color: var(--primary-color);
+    box-shadow: 0 6px 14px rgba(29, 78, 216, 0.24);
+}
+
+/* Timeline */
+[data-theme="light"] .timeline::before {
+    background: linear-gradient(180deg, #1D4ED8 0%, #0891B2 100%);
+    width: 3px;
+    left: 19.5px;
+    opacity: 0.45;
+}
+
+[data-theme="light"] .timeline-dot {
+    background: #0891B2;
+    border: 3px solid #FFFFFF;
+    width: 18px;
+    height: 18px;
+    left: 12px;
+    top: 4px;
+    box-shadow: 0 0 0 2px #0891B2, 0 4px 10px rgba(8, 145, 178, 0.28);
+}
+
+/* Projects */
+[data-theme="light"] .project-img {
+    background: #E2E8F0;
+    border-right: 1px solid #CBD5E1;
+}
+
+[data-theme="light"] .project-card.reverse .project-img {
+    border-right: none;
+    border-left: 1px solid #CBD5E1;
+}
+
+[data-theme="light"] .project-img.logo-img-container {
+    background: #F8FAFC;
+}
+
+[data-theme="light"] .project-tech span {
+    background: #EFF6FF;
+    color: #1D4ED8;
+    border: 1px solid #BFDBFE;
+}
+
+[data-theme="light"] .project-features li i {
+    color: #0891B2;
+}
+
+/* GitHub Section */
+[data-theme="light"] .github-profile-header {
+    border-bottom: 1px solid #CBD5E1;
+}
+
+[data-theme="light"] .gh-avatar {
+    border-color: #1D4ED8;
+    box-shadow: 0 4px 14px rgba(29, 78, 216, 0.16);
+}
+
+[data-theme="light"] .gh-badge {
+    background: #EFF6FF;
+    color: #1D4ED8;
+    border: 1px solid #BFDBFE;
+}
+
+[data-theme="light"] .gh-metric-box {
+    background: #F8FAFC;
+    border: 1px solid #CBD5E1;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+[data-theme="light"] .gh-metric-box:hover {
+    background: #FFFFFF;
+    border-color: var(--primary-color);
+}
+
+/* Certificates */
+[data-theme="light"] .certificate-card:hover {
+    border-color: #D97706;
+    box-shadow: 0 14px 32px rgba(217, 119, 6, 0.14), 0 4px 10px rgba(15, 23, 42, 0.05);
+}
+
+[data-theme="light"] .cert-icon-wrapper {
+    background: #FFFBEB;
+    border: 2px solid #F59E0B;
+    color: #D97706;
+    box-shadow: 0 4px 14px rgba(245, 158, 11, 0.18);
+}
+
+[data-theme="light"] .cert-badge.rank {
+    background: #FFFBEB;
+    color: #B45309;
+    border: 1px solid #FCD34D;
+}
+
+[data-theme="light"] .cert-badge.semester {
+    background: #EFF6FF;
+    color: #1D4ED8;
+    border: 1px solid #BFDBFE;
+}
+
+[data-theme="light"] .cert-tags span {
+    background: #F8FAFC;
+    color: #334155;
+    border: 1px solid #CBD5E1;
+}
+
+/* Contact */
+[data-theme="light"] .contact-card .icon {
+    background: #EFF6FF;
+    border: 1px solid #BFDBFE;
+    color: #1D4ED8;
+    box-shadow: 0 4px 12px rgba(29, 78, 216, 0.1);
+}
+
+/* Footer */
+[data-theme="light"] footer {
+    background: #FFFFFF;
+    border-top: 1px solid #CBD5E1;
+    box-shadow: 0 -4px 20px rgba(15, 23, 42, 0.04);
+}
+
+@media (max-width: 992px) {
+    [data-theme="light"] .project-img,
+    [data-theme="light"] .project-card.reverse .project-img {
+        border-right: none;
+        border-left: none;
+        border-bottom: 1px solid #CBD5E1;
+    }
+}
+
+@media (max-width: 768px) {
+    [data-theme="light"] .nav-links {
+        background: rgba(255, 255, 255, 0.96);
+        border-bottom: 1px solid #CBD5E1;
+        box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
     }
 }
